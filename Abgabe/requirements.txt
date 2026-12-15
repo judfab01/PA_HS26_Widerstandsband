@@ -1,0 +1,5 @@
+numpy==2.4.6
+opencv-contrib-python==5.0.0.93
+mediapipe==0.10.35
+onnxruntime==1.31.0
+rfdetr==1.11.2
