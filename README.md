@@ -1,0 +1,1 @@
+# PA_HS26_Widerstandsband
