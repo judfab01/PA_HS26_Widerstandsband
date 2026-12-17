@@ -1,9 +1,0 @@
-.venv/
-.venv*/
-venv_*/
-__pycache__/
-output_*/
-.DS_Store
-# Modelldateien: nur gezielt mit "git add -f" aufnehmen (unter 100 MiB), sonst GitHub Release
-*.onnx
-*.task
