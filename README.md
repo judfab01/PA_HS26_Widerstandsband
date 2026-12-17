@@ -40,7 +40,7 @@ PA_HS26_Widerstandsband/
 `instanthmr/` und `instanthmr.onnx` sind nicht im Repository (Dateigrösse) und werden separat
 bezogen:
 
-1. `Modelle.zip` herunterladen: [Link einfügen]
+1. `Modelle.zip` herunterladen: <https://zhaw-my.sharepoint.com/:f:/g/personal/judfab01_students_zhaw_ch/cgqAlaN0iollTKLQuY5b8dJ3EgUDE-TGccNrBGYz-7bqpn_h5w>
 2. ZIP durch Doppelklick entpacken (Windows: Rechtsklick, `Alle extrahieren`). Es entsteht ein
    Ordner mit `instanthmr/` und `models/`.
 3. **Vor dem ersten Start** beide Ordner in den Ordner `Abgabe/` des geklonten Repositorys ziehen.
