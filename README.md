@@ -41,21 +41,10 @@ PA_HS26_Widerstandsband/
 bezogen:
 
 1. `Modelle.zip` herunterladen: [Link einfügen]
-2. Im Terminal, ausgehend vom Ordner `PA_HS26_Widerstandsband`, an die richtige Stelle entpacken:
-
-**macOS**
-
-```bash
-unzip ~/Downloads/Modelle.zip -d Abgabe
-```
-
-**Windows (PowerShell)**
-
-```powershell
-Expand-Archive "$HOME\Downloads\Modelle.zip" -DestinationPath Abgabe -Force
-```
-
-3. Prüfen: `Abgabe/instanthmr/__init__.py` und `Abgabe/models/instanthmr.onnx` müssen existieren.
+2. ZIP durch Doppelklick entpacken (Windows: Rechtsklick, `Alle extrahieren`). Es entsteht ein
+   Ordner mit `instanthmr/` und `models/`.
+3. **Vor dem ersten Start** beide Ordner in den Ordner `Abgabe/` des geklonten Repositorys ziehen.
+4. Prüfen: `Abgabe/instanthmr/__init__.py` und `Abgabe/models/instanthmr.onnx` müssen existieren.
 
 `pose_landmarker_heavy.task` lädt `Pipeline.py` beim ersten Start mit MediaPipe selbst herunter.
 
@@ -65,20 +54,45 @@ Alle Befehle im Terminal, ausgehend vom Ordner `PA_HS26_Widerstandsband`.
 
 **macOS**
 
+Zuerst prüfen, ob Python 3.11 vorhanden ist:
+
+```bash
+python3.11 --version
+```
+
+Wird eine Version angezeigt:
+
 ```bash
 cd Abgabe
 ./setup.sh
 cd ..
-source Abgabe/.venv/bin/activate
 ```
 
-Liegt `python3.11` nicht im Pfad:
+Meldet der Befehl `command not found`, eine der beiden Varianten wählen.
+
+Mit Homebrew:
 
 ```bash
-PYTHON=/Pfad/zu/python3.11 ./setup.sh
+brew install python@3.11
+cd Abgabe
+./setup.sh
+cd ..
 ```
 
-Erfolgsmeldung: `Setup OK`.
+Mit Anaconda oder Miniconda:
+
+```bash
+conda create -n py311 python=3.11 -y
+cd Abgabe
+PYTHON="$(conda run -n py311 which python)" ./setup.sh
+cd ..
+```
+
+Erfolgsmeldung: `Setup OK`. Danach die Umgebung aktivieren:
+
+```bash
+source Abgabe/.venv/bin/activate
+```
 
 **Windows**
 

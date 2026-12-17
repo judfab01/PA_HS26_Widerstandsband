@@ -13,5 +13,5 @@ source .venv/bin/activate
 pip install --upgrade pip
 pip install -r requirements.txt
 pip check
-python -c "import cv2, numpy, mediapipe, onnxruntime, rfdetr; print('Setup OK, cv2', cv2.__version__, 'numpy', numpy.__version__)"
+python -c "import cv2, numpy, mediapipe, onnxruntime; from rfdetr import RFDETRNano; print('Setup OK, cv2', cv2.__version__, 'numpy', numpy.__version__)"
 echo "Aktivieren: source Abgabe/.venv/bin/activate   |   Start: python Abgabe/Pipeline.py"

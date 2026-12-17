@@ -3,3 +3,5 @@ opencv-contrib-python==5.0.0.93
 mediapipe==0.10.35
 onnxruntime==1.31.0
 rfdetr==1.11.2
+torch==2.14.1
+torchvision==0.29.2
